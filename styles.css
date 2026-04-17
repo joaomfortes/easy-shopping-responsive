@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+}
+
+
+.wrapper {
+    height: 100vh;
+    width: 100%;
+}
+
+.container-left {
+    display: inline-block;
+    width: 60%;
+    margin-left: 136px;
+    margin-top: 20%;
+}
+
+.container-right {
+    display: inline-block;
+    background-color: rgba(93, 93, 125, 0.16);
+    height: 100vh;
+    width: 40%;
+    position: absolute;
+}
+
+.home-image {
+    position: relative;
+    top: 25%;
+    right: 130px;
+}
+
+header {
+    margin: 24px 0 0 57px;
+}
+
+.home-link {
+    font-size: 28px;
+    line-height: 41px;
+    color: #5D5D7D;
+    cursor: pointer;
+    margin-right: 41px;
+}
+
+a:nth-child(2) {
+    opacity: .4;
+}
+
+a:hover {
+    opacity: .4;
+}
+
+a:active {
+    opacity: .8;
+}
+
+.home-h1 {
+    font-size: 70px;
+    width: 50%;
+    color: #5D5D7D;
+    line-height: 80px;
+}
+
+.home-p {
+    font-size: 28px;
+    width: 56ch;
+    color: #5D5D7D;
+    line-height: 48px;
+    opacity: .6;
+    margin: 15px 0;
+}
+
+.home-button {
+    width: 269px;
+    height: 62px;
+    background-color: #9499EA;
+    box-shadow: 0px 10px 24px rgba(148, 153, 234, 0.098);
+    color: #FFFFFF;
+    font-size: 28px;
+    line-height: 36px;
+    text-align: center;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: .8;
+}
+
+button:active {
+    opacity: .4;
+}
+
+
+@media screen and (max-width: 1024px) {
+    header {
+        display: none;
+    }
+
+    .container-left {
+        width: 100%;
+        height: 50%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .container-right {
+        display: block;
+        height: auto;
+        width: 100%;
+        position: static;
+        padding: 40px;
+    }
+
+    .home-image {
+        position: static;
+        max-width: 90%;
+    }
+
+
+    .home-h1 {
+        font-size: 36px;
+        line-height: 52px;
+        width: auto;
+        margin: 58px 50px 0 50px;
+        text-align: center;
+    }
+
+    .home-p {
+        margin: 15px 40px;
+        width: auto;
+        text-align: center;
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .home-button {
+        margin: 0 auto;
+        display: block;
+    }
+}
